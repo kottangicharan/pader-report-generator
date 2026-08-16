@@ -1,0 +1,14 @@
+.env
+__pycache__/
+*.pyc
+venv/
+.venv/
+.claude/
+
+# Dataset is private and is not redistributed — see README §1
+icsr_sample_*.csv
+icsr_sample_*.xlsx
+
+# Generated outputs — derived from the private dataset, regenerate locally with main.py
+report_output.md
+evidence.json
